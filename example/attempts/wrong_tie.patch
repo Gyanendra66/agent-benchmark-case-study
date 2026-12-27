@@ -1,0 +1,9 @@
+--- a/text_tools.py
++++ b/text_tools.py
+@@ -1,2 +1,6 @@
+ def count_words(text):
+     return len(text.split())
++
++
++def longest_word(text):
++    return sorted(text.split(), key=len)[-1] if text.split() else ""

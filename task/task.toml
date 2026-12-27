@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+# The solver's source tree is all the grader receives. Build output and Git data stay behind.
+artifacts = [
+  { source = "/app", destination = "app", exclude = [".git", "build", "build-*", "cmake-build-*", "*.o", "*.a", "*.d", "*.so"] },
+]
+
+[metadata]
+title = "Range deletes in indexed write batches and transactions"
+category = "software-engineering"
+task_type = "feature"
+language = "cpp"
+tags = ["cpp", "database", "storage-engine", "transactions", "concurrency", "long-horizon"]
+upstream_repository = "https://github.com/facebook/rocksdb"
+upstream_commit = "3f56cbf410d680da46af16e6f19ab10da52be2f5"
+upstream_license = "GPL-2.0 OR Apache-2.0"
+feature_tests = 68
+regression_tests = 13
+requires_internet = false
+
+[agent]
+timeout_sec = 14400.0
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 3600.0
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 3600.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[environment]
+build_timeout_sec = 3600.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480

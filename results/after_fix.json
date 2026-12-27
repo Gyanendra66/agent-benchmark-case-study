@@ -1,0 +1,14 @@
+{
+  "note": "The same tests after the fix. Attempts 1 and 2 used an older task description and were not graded again.",
+  "total_tests": 68,
+  "attempts": {
+    "attempt-3": [
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ],
+    "attempt-4": [],
+    "attempt-5": [],
+    "attempt-6": []
+  }
+}

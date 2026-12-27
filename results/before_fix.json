@@ -1,0 +1,43 @@
+{
+  "note": "Feature tests each AI attempt failed before the unfair test was fixed.",
+  "total_tests": 68,
+  "attempts": {
+    "attempt-1": [
+      "txn_commit_time_batch_write_prepared",
+      "txn_commit_time_batch_write_unprepared",
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ],
+    "attempt-2": [
+      "txn_commit_time_batch_write_prepared",
+      "txn_commit_time_batch_write_unprepared",
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ],
+    "attempt-3": [
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ],
+    "attempt-4": [
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ],
+    "attempt-5": [
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ],
+    "attempt-6": [
+      "txn_later_commit_wins_prepared_write_committed",
+      "txn_later_commit_wins_prepared_write_prepared",
+      "txn_later_commit_wins_prepared_write_unprepared",
+      "txn_later_commit_wins_unprepared_write_committed",
+      "txn_later_commit_wins_unprepared_write_prepared",
+      "txn_later_commit_wins_unprepared_write_unprepared"
+    ]
+  }
+}

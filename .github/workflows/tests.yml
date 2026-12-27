@@ -1,0 +1,15 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests
+      - name: Grade the example task
+        run: |
+          docker build -q -t example-task example/environment
+          python3 tools/validate_task.py example-task example out empty reference wrong_tie=example/attempts/wrong_tie.patch
